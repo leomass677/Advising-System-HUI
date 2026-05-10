@@ -1,0 +1,351 @@
+{
+  "programmes": [
+    {
+      "name": "Software Engineering",
+      "code": "SEN",
+      "graduationRequirements": {
+        "UTME": { "totalCredits": 160, "coreCredits": 154, "electiveCredits": 6 },
+        "DirectEntry": { "totalCredits": 120, "coreCredits": 114, "electiveCredits": 6 },
+        "Transfer100": { "totalCredits": 160, "coreCredits": 154, "electiveCredits": 6 },
+        "Transfer200": { "totalCredits": 114, "coreCredits": 108, "electiveCredits": 6 },
+        "Transfer300": { "totalCredits": 73, "coreCredits": 67, "electiveCredits": 6 }
+      },
+      "levels": {
+        "100": {
+          "Harmattan": [
+            { "code": "SEN101", "title": "Introduction to Computing and Applications", "units": 3, "status": "C" },
+            { "code": "MAT101", "title": "Algebra and Trigonometry", "units": 3, "status": "C" },
+            { "code": "MAT103", "title": "Vectors, Mechanics and Geometry", "units": 3, "status": "C" },
+            { "code": "CHM105", "title": "General Physical Chemistry", "units": 3, "status": "C" },
+            { "code": "PHY101", "title": "Mechanics, Thermal Physics & Waves", "units": 3, "status": "C" },
+            { "code": "PHY107", "title": "General Physics Laboratory I", "units": 1, "status": "C" },
+            { "code": "CMP101", "title": "Introduction to Computer Science", "units": 3, "status": "C" },
+            { "code": "GNS101", "title": "Communication in English I", "units": 2, "status": "R" },
+            { "code": "GNS103", "title": "Basic Communication in Arabic I", "units": 1, "status": "R" },
+            { "code": "GNS105", "title": "Use of Library, Study Skills and ICT", "units": 2, "status": "R" }
+          ],
+          "Rain": [
+            { "code": "SEN102", "title": "Principles of Programming I", "units": 2, "status": "C" },
+            { "code": "SEN104", "title": "Introduction to Web Technologies", "units": 2, "status": "C" },
+            { "code": "MAT102", "title": "Calculus", "units": 3, "status": "C" },
+            { "code": "PHY102", "title": "Electricity, Magnetism & Modern Physics", "units": 3, "status": "C" },
+            { "code": "PHY108", "title": "General Physics Laboratory II", "units": 1, "status": "C" },
+            { "code": "CMP102", "title": "Introduction to Problem Solving", "units": 3, "status": "C" },
+            { "code": "STA102", "title": "Statistical Inference I", "units": 3, "status": "C" },
+            { "code": "STA104", "title": "Introduction to Probability", "units": 2, "status": "C" },
+            { "code": "GNS102", "title": "Communication in English II", "units": 2, "status": "R" },
+            { "code": "GNS104", "title": "Islamic Faith and Practice", "units": 1, "status": "R" },
+            { "code": "GNS106", "title": "Nigeria People, Culture and the Economy", "units": 2, "status": "R" }
+          ]
+        },
+        "200": {
+          "Harmattan": [
+            { "code": "SEN201", "title": "Introduction to Software Engineering", "units": 3, "status": "C" },
+            { "code": "SEN205", "title": "Software Requirements and Design", "units": 3, "status": "C" },
+            { "code": "SEN207", "title": "Computer Architecture and Organization", "units": 3, "status": "C" },
+            { "code": "SEN211", "title": "Software Construction", "units": 2, "status": "C" },
+            { "code": "SEN213", "title": "Principle of Operating System", "units": 2, "status": "C" },
+            { "code": "MAT205", "title": "Linear Algebra I", "units": 2, "status": "C" },
+            { "code": "STA209", "title": "Statistics for Physical Sciences and Engineering I", "units": 2, "status": "C" },
+            { "code": "GNS201", "title": "Logic, Philosophy, and Human Existence", "units": 2, "status": "R" },
+            { "code": "GNS203", "title": "Basic Communication in Arabic II", "units": 1, "status": "R" },
+            { "code": "GNS205", "title": "Introduction to Entrepreneurship", "units": 2, "status": "R" }
+          ],
+          "Rain": [
+            { "code": "SEN202", "title": "Principles of Programming II", "units": 3, "status": "C" },
+            { "code": "SEN204", "title": "Logic and Its Application in Computer Science", "units": 2, "status": "C" },
+            { "code": "SEN208", "title": "Design and Analysis of Computer Algorithms", "units": 2, "status": "C" },
+            { "code": "SEN212", "title": "Software Engineering Process", "units": 2, "status": "C" },
+            { "code": "CMP212", "title": "Computer Hardware", "units": 3, "status": "C" },
+            { "code": "CMP204", "title": "Data Structure and Algorithms", "units": 3, "status": "C" },
+            { "code": "CMP208", "title": "Discrete Structure", "units": 3, "status": "C" },
+            { "code": "GNS202", "title": "Nigerian People, Culture & Economy", "units": 2, "status": "R" },
+            { "code": "GNS204", "title": "Basic Islamic Concepts", "units": 1, "status": "R" },
+            { "code": "GNS206", "title": "Contemporary Health Issues", "units": 2, "status": "R" }
+          ]
+        },
+        "300": {
+          "Harmattan": [
+            { "code": "SEN301", "title": "Object-Oriented Analysis and Design", "units": 3, "status": "C" },
+            { "code": "SEN303", "title": "Software Testing and Quality Assurance", "units": 2, "status": "C" },
+            { "code": "SEN305", "title": "Web Application Development", "units": 3, "status": "C" },
+            { "code": "SEN307", "title": "Database Systems", "units": 3, "status": "C" },
+            { "code": "SEN311", "title": "Research Methodology", "units": 2, "status": "C" },
+            { "code": "SEN313", "title": "Engineering Mobile Applications", "units": 3, "status": "C" },
+            { "code": "CMP331", "title": "Operation Research", "units": 3, "status": "C" },
+            { "code": "GNS301", "title": "Environment & Sustainable Development", "units": 2, "status": "R" },
+            { "code": "GNS303", "title": "Entrepreneurship and Skills Development", "units": 2, "status": "R" }
+          ],
+          "Rain": [
+            { "code": "SEN399", "title": "SIWES", "units": 6, "status": "C" },
+            { "code": "GNS302", "title": "Leadership Skills, Peace & Conflict Resolution", "units": 2, "status": "R" }
+          ]
+        },
+        "400": {
+          "Harmattan": [
+            { "code": "SEN401", "title": "Software Configuration Management and Maintenance", "units": 2, "status": "C" },
+            { "code": "SEN403", "title": "Software Engineering Project Management", "units": 2, "status": "C" },
+            { "code": "SEN407", "title": "Software Engineering Professional Practice", "units": 2, "status": "C" },
+            { "code": "SEN409", "title": "Software Engineering Security", "units": 2, "status": "C" },
+            { "code": "SEN415", "title": "Concepts of Programming Languages", "units": 3, "status": "C" },
+            { "code": "SEN499", "title": "Final Year Student's Project", "units": 6, "status": "C" }
+          ],
+          "Rain": [
+            { "code": "SEN402", "title": "Software Engineering Economics", "units": 2, "status": "C" },
+            { "code": "CMP408", "title": "Human Computer Interaction", "units": 3, "status": "C" },
+            { "code": "SEN406", "title": "Open Source Software Development and Applications", "units": 2, "status": "C" },
+            { "code": "SEN408", "title": "Distributed, Parallel and Cloud Computing", "units": 2, "status": "C" },
+            { "code": "SEN410", "title": "Software Architecture and Design", "units": 2, "status": "C" },
+            { "code": "SEN420", "title": "Unix/Linux Operating Systems", "units": 2, "status": "C" },
+            { "code": "CMP420", "title": "Computer Networks and Communication", "units": 3, "status": "C" }
+          ],
+          "Electives": [
+            { "code": "CMP411", "title": "AI and Expert Systems", "units": 3, "status": "E" },
+            { "code": "SEN412", "title": "Special Topics in Software Engineering", "units": 2, "status": "E" },
+            { "code": "SEN413", "title": "Parallel Algorithm and Programming", "units": 2, "status": "E" },
+            { "code": "SEN414", "title": "Fault-Tolerant Computer", "units": 2, "status": "E" },
+            { "code": "SEN416", "title": "Game Design and Development", "units": 2, "status": "E" },
+            { "code": "CMP412", "title": "Modelling and Computer Simulation", "units": 3, "status": "E" },
+            { "code": "CMP433", "title": "Computer Graphics and Visualization", "units": 3, "status": "E" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Cybersecurity",
+      "code": "CYB",
+      "graduationRequirements": {
+        "UTME": { "totalCredits": 167, "coreCredits": 161, "electiveCredits": 6 },
+        "DirectEntry": { "totalCredits": 128, "coreCredits": 122, "electiveCredits": 6 },
+        "Transfer100": { "totalCredits": 167, "coreCredits": 161, "electiveCredits": 6 },
+        "Transfer200": { "totalCredits": 126, "coreCredits": 120, "electiveCredits": 6 },
+        "Transfer300": { "totalCredits": 78, "coreCredits": 72, "electiveCredits": 6 }
+      },
+      "levels": {
+        "100": {
+          "Harmattan": [
+            { "code": "CMP101", "title": "Introduction to Computer Science", "units": 3, "status": "C" },
+            { "code": "CHM105", "title": "General Physical Chemistry", "units": 3, "status": "C" },
+            { "code": "BGY101", "title": "General Introductory Biology", "units": 3, "status": "C" },
+            { "code": "MAT101", "title": "Algebra and Trigonometry", "units": 3, "status": "C" },
+            { "code": "MAT103", "title": "Vectors, Mechanics and Geometry", "units": 3, "status": "C" },
+            { "code": "PHY101", "title": "Mechanics, Thermal Physics & Waves", "units": 3, "status": "C" },
+            { "code": "PHY107", "title": "General Physics Laboratory I", "units": 1, "status": "C" },
+            { "code": "GNS101", "title": "Communication in English I", "units": 2, "status": "C" },
+            { "code": "GNS103", "title": "Basic Communication in Arabic I", "units": 1, "status": "C" },
+            { "code": "GNS105", "title": "Use of Library, Study Skills", "units": 2, "status": "C" }
+          ],
+          "Rain": [
+            { "code": "CYB102", "title": "Fundamental Of Cyber Security I", "units": 2, "status": "C" },
+            { "code": "CMP102", "title": "Introduction to Problem Solving", "units": 3, "status": "C" },
+            { "code": "GNS102", "title": "Communication in English II", "units": 2, "status": "C" },
+            { "code": "MAT102", "title": "Calculus", "units": 3, "status": "C" },
+            { "code": "PHY102", "title": "Electricity, Magnetism & Modern Physics", "units": 3, "status": "C" },
+            { "code": "PHY108", "title": "General Physics Laboratory II", "units": 1, "status": "C" },
+            { "code": "CHM104", "title": "General Inorganic Chemistry", "units": 2, "status": "C" },
+            { "code": "STA102", "title": "Statistical Inference I", "units": 3, "status": "C" },
+            { "code": "STA104", "title": "Introduction to Probability", "units": 2, "status": "C" },
+            { "code": "GNS104", "title": "Islamic Faith and Practices", "units": 1, "status": "C" },
+            { "code": "GNS106", "title": "Nigeria People, Culture and the Economy", "units": 2, "status": "C" }
+          ]
+        },
+        "200": {
+          "Harmattan": [
+            { "code": "CYB201", "title": "Fundamental of Cyber Security II", "units": 2, "status": "C" },
+            { "code": "CYB203", "title": "Cybersecurity in Business and Industry", "units": 2, "status": "C" },
+            { "code": "CYB205", "title": "Introduction to Digital Forensics", "units": 2, "status": "C" },
+            { "code": "CMP201", "title": "Computer Programming I", "units": 3, "status": "C" },
+            { "code": "CMP205", "title": "Operating Systems", "units": 3, "status": "C" },
+            { "code": "MAT201", "title": "Mathematical Methods I", "units": 3, "status": "C" },
+            { "code": "MAT205", "title": "Linear Algebra I", "units": 2, "status": "C" },
+            { "code": "GNS201", "title": "Logic, Philosophy, and Human Existence", "units": 2, "status": "C" },
+            { "code": "GNS203", "title": "Basic Communication in Arabic II", "units": 1, "status": "C" },
+            { "code": "GNS205", "title": "Introduction to Entrepreneurship", "units": 2, "status": "C" }
+          ],
+          "Rain": [
+            { "code": "CYB202", "title": "System and Network Administration", "units": 3, "status": "C" },
+            { "code": "CYB204", "title": "Computer Communication Networks", "units": 3, "status": "C" },
+            { "code": "CYB206", "title": "Enterprise and Perimeter Security", "units": 2, "status": "C" },
+            { "code": "CYB208", "title": "Information Security Policy", "units": 2, "status": "C" },
+            { "code": "CMP202", "title": "Computer Programming II", "units": 3, "status": "C" },
+            { "code": "CMP204", "title": "Fundamentals of Data Structures", "units": 3, "status": "C" },
+            { "code": "CMP208", "title": "Discrete Structures", "units": 3, "status": "C" },
+            { "code": "GNS202", "title": "Nigerian People, Culture & Economy", "units": 2, "status": "C" },
+            { "code": "GNS204", "title": "Basic Islamic Concepts", "units": 1, "status": "C" },
+            { "code": "GNS206", "title": "Contemporary Health Issues", "units": 2, "status": "C" }
+          ]
+        },
+        "300": {
+          "Harmattan": [
+            { "code": "CYB301", "title": "Software-Defined Networks", "units": 2, "status": "C" },
+            { "code": "CYB303", "title": "Cryptographic Techniques", "units": 2, "status": "C" },
+            { "code": "CYB305", "title": "Biometric Security", "units": 2, "status": "C" },
+            { "code": "CYB307", "title": "Information Security Engineering", "units": 2, "status": "C" },
+            { "code": "CYB309", "title": "System Security", "units": 2, "status": "C" },
+            { "code": "CMP310", "title": "Algorithms and Complexity Analysis", "units": 3, "status": "C" },
+            { "code": "CMP315", "title": "Computer Architecture and Organization I", "units": 3, "status": "C" },
+            { "code": "CMP321", "title": "System Analysis and Design", "units": 3, "status": "C" },
+            { "code": "GNS301", "title": "Environment & Sustainable Development", "units": 2, "status": "C" },
+            { "code": "GNS303", "title": "Entrepreneurship and Skills Development", "units": 2, "status": "C" }
+          ],
+          "Rain": [
+            { "code": "CYB388", "title": "Industrial Training", "units": 6, "status": "C" },
+            { "code": "GNS302", "title": "Leadership Skills, Peace & Conflict Resolution", "units": 2, "status": "C" }
+          ]
+        },
+        "400": {
+          "Harmattan": [
+            { "code": "CYB401", "title": "Database Management and Control System", "units": 2, "status": "C" },
+            { "code": "CYB403", "title": "System Vulnerability Assessment and Testing", "units": 3, "status": "C" },
+            { "code": "CYB405", "title": "Cloud Computing Security", "units": 2, "status": "C" },
+            { "code": "CYB407", "title": "Information Disaster Recovery", "units": 2, "status": "C" },
+            { "code": "CYB409", "title": "VoIP and Multimedia Security", "units": 2, "status": "C" },
+            { "code": "CMP403", "title": "Software Engineering", "units": 3, "status": "C" },
+            { "code": "CMP411", "title": "Artificial Intelligence", "units": 2, "status": "C" },
+            { "code": "CYB499", "title": "Final Year Students Project", "units": 6, "status": "C" }
+          ],
+          "Rain": [
+            { "code": "CYB402", "title": "Fault Tolerant Computing", "units": 2, "status": "C" },
+            { "code": "CYB404", "title": "Cryptography: Algorithms and Applications", "units": 3, "status": "C" },
+            { "code": "CYB406", "title": "Cyber Law", "units": 1, "status": "C" },
+            { "code": "CYB408", "title": "Information Security Risk Analysis and Management", "units": 2, "status": "C" },
+            { "code": "CYB410", "title": "Ethical Hacking and Reverse Engineering", "units": 2, "status": "C" },
+            { "code": "CYB412", "title": "Special Topics on Information Security", "units": 2, "status": "C" },
+            { "code": "CMP412", "title": "Modelling and Simulation", "units": 3, "status": "C" }
+          ],
+          "Electives": [
+            { "code": "CYB413", "title": "Enterprise Security and Information Assurance", "units": 2, "status": "E" },
+            { "code": "CYB411", "title": "Security Strategies for Web Applications and Social Networks", "units": 2, "status": "E" },
+            { "code": "CYB415", "title": "Forensic Analysis", "units": 2, "status": "E" },
+            { "code": "CYB417", "title": "Threats, Exploits, and Countermeasures", "units": 2, "status": "E" },
+            { "code": "CYB419", "title": "Application Security", "units": 2, "status": "E" },
+            { "code": "CYB414", "title": "Information Security Models", "units": 2, "status": "E" },
+            { "code": "CYB420", "title": "Privacy in a Networked World", "units": 2, "status": "E" },
+            { "code": "CMP420", "title": "Computer Networks and Communication", "units": 2, "status": "E" }
+          ]
+        }
+      }
+    },
+    {
+      "name": "Computer Science",
+      "code": "CMP",
+      "graduationRequirements": {
+        "UTME": { "totalCredits": 168, "coreCredits": 162, "electiveCredits": 6 },
+        "DirectEntry": { "totalCredits": 134, "coreCredits": 128, "electiveCredits": 6 },
+        "Transfer100": { "totalCredits": 168, "coreCredits": 162, "electiveCredits": 6 },
+        "Transfer200": { "totalCredits": 128, "coreCredits": 122, "electiveCredits": 6 },
+        "Transfer300": { "totalCredits": 86, "coreCredits": 80, "electiveCredits": 6 }
+      },
+      "levels": {
+        "100": {
+          "Harmattan": [
+            { "code": "BGY101", "title": "Introductory General Biology", "units": 3, "status": "C" },
+            { "code": "CHM105", "title": "General Physical Chemistry", "units": 3, "status": "C" },
+            { "code": "CMP101", "title": "Introduction to Computer Science", "units": 3, "status": "C" },
+            { "code": "MAT101", "title": "Elementary Mathematics I (Algebra and Trigonometry)", "units": 3, "status": "C" },
+            { "code": "MAT103", "title": "Elementary Mathematics III (Vectors, Mechanics and Geometry)", "units": 3, "status": "C" },
+            { "code": "PHY101", "title": "Mechanics, Thermal Physics and Waves", "units": 3, "status": "C" },
+            { "code": "PHY107", "title": "General Physics Laboratory I", "units": 1, "status": "C" },
+            { "code": "GNS101", "title": "Communication in English I", "units": 2, "status": "C" },
+            { "code": "GNS103", "title": "Basic Communication in Arabic I", "units": 1, "status": "C" },
+            { "code": "GNS105", "title": "Use of Library, Study Skills and ICT", "units": 2, "status": "C" }
+          ],
+          "Rain": [
+            { "code": "CMP102", "title": "Introduction to Problem Solving", "units": 3, "status": "C" },
+            { "code": "MAT102", "title": "Elementary Mathematics II (Calculus)", "units": 3, "status": "C" },
+            { "code": "PHY102", "title": "Electricity, Magnetism and Modern Physics", "units": 3, "status": "C" },
+            { "code": "PHY108", "title": "General Physics Laboratory II", "units": 1, "status": "C" },
+            { "code": "STA104", "title": "Introduction to Probability Distribution", "units": 3, "status": "C" },
+            { "code": "GNS102", "title": "Communication in English II", "units": 2, "status": "C" },
+            { "code": "GNS104", "title": "Islamic Faith and Practices", "units": 1, "status": "C" }
+          ]
+        },
+        "200": {
+          "Harmattan": [
+            { "code": "CMP201", "title": "Computer Programming I", "units": 3, "status": "C" },
+            { "code": "CMP205", "title": "Operating Systems I", "units": 3, "status": "C" },
+            { "code": "CMP207", "title": "Foundations of Sequential Program", "units": 3, "status": "C" },
+            { "code": "CMP299", "title": "Industrial Training I", "units": 3, "status": "C" },
+            { "code": "MAT201", "title": "Mathematical Methods I", "units": 3, "status": "C" },
+            { "code": "STA209", "title": "Statistics for Physical Sciences and Engineering I", "units": 2, "status": "C" },
+            { "code": "GNS201", "title": "Logic, Philosophy and Human Existence", "units": 2, "status": "C" },
+            { "code": "GNS203", "title": "Basic Communication in Arabic II", "units": 1, "status": "C" },
+            { "code": "GNS205", "title": "Introduction to Entrepreneurship", "units": 2, "status": "C" }
+          ],
+          "Rain": [
+            { "code": "CMP202", "title": "Computer Programming II", "units": 3, "status": "C" },
+            { "code": "CMP204", "title": "Fundamentals of Data Structures", "units": 3, "status": "C" },
+            { "code": "CMP208", "title": "Discrete Structure", "units": 3, "status": "C" },
+            { "code": "CMP212", "title": "Computer Hardware", "units": 3, "status": "C" },
+            { "code": "PHY202", "title": "Electric Circuit Theory and Electronics", "units": 3, "status": "C" },
+            { "code": "STA210", "title": "Statistics for Physical Sciences and Engineering II", "units": 2, "status": "C" },
+            { "code": "GNS202", "title": "Nigerian People, Culture and the Economy", "units": 2, "status": "C" },
+            { "code": "GNS204", "title": "Basic Islamic Concepts", "units": 1, "status": "C" },
+            { "code": "GNS206", "title": "Contemporary Health Issues", "units": 2, "status": "C" }
+          ],
+          "Electives": [
+            { "code": "MAT203", "title": "Sets, Logic and Algebra", "units": 3, "status": "E" },
+            { "code": "MAT205", "title": "Linear Algebra I", "units": 2, "status": "E" },
+            { "code": "MAT207", "title": "Real Analysis I", "units": 3, "status": "E" },
+            { "code": "STA203", "title": "Statistical Inference II", "units": 4, "status": "E" },
+            { "code": "MAT202", "title": "Elementary Differential Equations", "units": 3, "status": "E" },
+            { "code": "MAT206", "title": "Linear Algebra II", "units": 2, "status": "E" },
+            { "code": "STA204", "title": "Probability II", "units": 4, "status": "E" }
+          ]
+        },
+        "300": {
+          "Harmattan": [
+            { "code": "CMP301", "title": "Structured Programming", "units": 3, "status": "C" },
+            { "code": "CMP305", "title": "Operating Systems II", "units": 3, "status": "C" },
+            { "code": "CMP315", "title": "Computer Architecture and Organization I", "units": 3, "status": "C" },
+            { "code": "CMP321", "title": "System Analysis and Design", "units": 3, "status": "C" },
+            { "code": "CMP399", "title": "Industrial Training II", "units": 3, "status": "C" },
+            { "code": "CMP317", "title": "Research Methodology", "units": 2, "status": "C" },
+            { "code": "CMP333", "title": "Computational Science and Numerical Methods", "units": 3, "status": "C" },
+            { "code": "GNS301", "title": "Environment & Sustainable Development", "units": 2, "status": "C" },
+            { "code": "GNS303", "title": "Entrepreneurship and Skills Development", "units": 2, "status": "C" }
+          ],
+          "Rain": [
+            { "code": "CMP302", "title": "Object Oriented Programming", "units": 3, "status": "C" },
+            { "code": "CMP304", "title": "Data Management I", "units": 3, "status": "C" },
+            { "code": "CMP308", "title": "Formal Methods and Software Development", "units": 3, "status": "C" },
+            { "code": "CMP310", "title": "Algorithms and Complexity Analysis", "units": 3, "status": "C" },
+            { "code": "CMP314", "title": "Computer Architecture and Organization II", "units": 3, "status": "C" },
+            { "code": "CMP316", "title": "Compiler Construction I", "units": 3, "status": "C" },
+            { "code": "CMP332", "title": "Survey of Programming Languages", "units": 4, "status": "C" },
+            { "code": "GNS302", "title": "Leadership Skills, Peace & Conflict Resolution", "units": 2, "status": "C" }
+          ],
+          "Electives": [
+            { "code": "CMP331", "title": "Operations Research", "units": 3, "status": "E" },
+            { "code": "CMP335", "title": "Statistical Computing", "units": 3, "status": "E" },
+            { "code": "CMP306", "title": "Theory of Computing", "units": 3, "status": "E" },
+            { "code": "CMP334", "title": "Numerical Analysis", "units": 3, "status": "E" }
+          ]
+        },
+        "400": {
+          "Harmattan": [
+            { "code": "CMP401", "title": "Organization of Programming Languages", "units": 3, "status": "C" },
+            { "code": "CMP403", "title": "Software Engineering", "units": 4, "status": "C" },
+            { "code": "CMP411", "title": "Artificial Intelligence", "units": 3, "status": "C" },
+            { "code": "CMP499", "title": "Project", "units": 6, "status": "C" }
+          ],
+          "Rain": [
+            { "code": "CMP404", "title": "Data Management II", "units": 3, "status": "C" },
+            { "code": "CMP408", "title": "Human Computer Interface", "units": 3, "status": "C" },
+            { "code": "CMP418", "title": "Net-Centric Computing", "units": 3, "status": "C" },
+            { "code": "CMP420", "title": "Computer Networks and Communications", "units": 3, "status": "C" }
+          ],
+          "Electives": [
+            { "code": "CMP415", "title": "Computer System Performance Evaluation", "units": 3, "status": "E" },
+            { "code": "CMP417", "title": "Computing Entrepreneurship", "units": 1, "status": "E" },
+            { "code": "CMP433", "title": "Computer Graphics and Visualization", "units": 3, "status": "E" },
+            { "code": "CMP410", "title": "Compiler Construction II", "units": 3, "status": "E" },
+            { "code": "CMP412", "title": "Modeling and Simulation", "units": 3, "status": "E" },
+            { "code": "CMP416", "title": "Formal Models of Computation", "units": 3, "status": "E" },
+            { "code": "CMP422", "title": "Special Topics in Computer Science", "units": 3, "status": "E" }
+          ]
+        }
+      }
+    }
+  ]
+}
